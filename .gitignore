@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+todo-reminder/
+*.log
+*.tsbuildinfo
+.DS_Store
